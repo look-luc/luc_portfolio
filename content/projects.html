@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+        <title>Luc's Portfolio</title>
+
+        <link rel="icon" type="image/x-icon" href="./public/favicon.ico" />
+        <link rel="stylesheet" href="projects.css" />
+
+        <script src="index.js" defer></script>
+    </head>
+
+    <body>
+        <nav id="navbar" class="navigation_bar">
+            <a href="../index.html" class="button not">About</a>
+            <a href="./research.html" class="button not">Research</a>
+            <a href="./projects.html" class="button active">Projects</a>
+            <a href="./experience.html" class="button not">Experience</a>
+            <a href="./resume.html" class="button not">Resume</a>
+            <a href="./publication.html" class="button not">Publication</a>
+            <a href="./contact.html" class="button not">Contact</a>
+        </nav>
+        <header class="project_header">Projects</header>
+        <main>
+            <div class="main-wrapper">
+                <div class="pub-container">
+                  <div class="publication">
+                    <span class="pub-title">
+                      <a href="https://github.com/look-luc/Speech-Alignment">
+                          Multilingual Force Aligner
+                      </a>
+                    </span>
+                    <h4 class="authors">University of Colorado Boulder</h4>
+                    <p>
+                      <ul>
+                        <li>
+                            Architected a containerized, asynchronous speech-to-text forced alignment microservice pipeline using REST APIs, RabbitMQ message queues, PostgreSQL, and Docker to process multilingual audio workloads.
+                        </li>
+                        <li>
+                            Fine-tuned Qwen3-ForcedAligner-0.6B using PEFT LoRA across multilingual speech corpora (WaxalNLP and FLEURS) to improve cross-lingual phonetic boundary precision.
+                        </li>
+                        <li>
+                            Built automated post-processing workflows to export word- and phone-level alignments into Praat TextGrid files for downstream acoustic and phonetic analysis.
+                        </li>
+                        <li>
+                            Utilized Hugging Face's PEFT (LoRA), RabbitMQ, PostgreSQL, Docker, Praat
+                        </li>
+                      </ul>
+                    </p>
+                    <span class="pub-title">
+                      <a href="https://github.com/look-luc/SpokenEnglish.git">
+                          Spoken English Classifier
+                      </a>
+                    </span>
+                    <h4 class="authors">University of Colorado Boulder</h4>
+                    <p>
+                      <ul>
+                        <li>
+                            Engineered an end-to-end NLP pipeline using Conv-BERT to classify discourse overlap from the Santa Barbara Corpus of Spoken American English dataset
+                        </li>
+                      </ul>
+                    </p>
+                    <span class="pub-title">
+                        Mental Health Resource Search & Taxonomy
+                    </span>
+                    <p>
+                      <ul>
+                        <li>
+                            Full stack developer & designer of a searchable relational database utilizing
+                            PostgreSQL to filter resources for a Peer Support initiative with Django as a
+                            full-stack pipeline
+                        </li>
+                      </ul>
+                    </p>
+                  </div>
+                </div>
+            </div>
+        </main>
+        <footer>
+            @Luc De Nardi Initially done in Typescript and React, Migrated to
+            vanilla HTML, CSS, and Javascript
+        </footer>
+    </body>
+</html>
